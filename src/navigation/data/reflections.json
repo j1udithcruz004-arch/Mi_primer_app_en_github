@@ -1,0 +1,5 @@
+[
+  { "id": 1, "planta": "Manzanilla", "texto": "En cada flor blanca habita la sabiduría de nuestros ancestros." },
+  { "id": 2, "planta": "Hierbabuena", "texto": "El aroma de la tierra también enseña a sanar con paciencia." },
+  { "id": 3, "planta": "Ruda", "texto": "La tradición cuida la memoria de quienes caminaron antes." }
+]

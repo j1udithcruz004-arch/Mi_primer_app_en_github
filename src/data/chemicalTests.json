@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "clave": "ruda",
+    "nombre": "Ruda",
+    "icono": "🌿",
+    "promedio": "76.66 °C",
+    "detalle": "M1: 71° | M2: 85° | M3: 74°",
+    "descripcion": "L ruda es una planta"
+  },
+  {
+    "id": 2,
+    "clave": "ph",
+    "nombre": "Nivel de pH",
+    "icono": "🧪",
+    "promedio": "6",
+    "detalle": "M1: 6 | M2: 5 | M3: 7",
+    "descripcion": "Valor cercano a la neutralidad."
+  },
+  {
+    "id": 3,
+    "clave": "tiempo",
+    "nombre": "Tiempo de preparación",
+    "icono": "⏱️",
+    "promedio": "5 min 20 s",
+    "detalle": "M1: 2 min | M2: 5 min | M3: 9 min",
+    "descripcion": "Tiempo promedio de elaboración."
+  },
+  {
+    "id": 4,
+    "clave": "cantidad",
+    "nombre": "Cantidad",
+    "icono": "💧",
+    "promedio": "233 ml",
+    "detalle": "M1: 299 ml | M2: 275 ml | M3: 125 ml",
+    "descripcion": "Volumen promedio obtenido."
+  },
+  {
+    "id": 5,
+    "clave": "color",
+    "nombre": "Color",
+    "icono": "🎨",
+    "promedio": "Nivel 2",
+    "detalle": "Coloración media",
+    "descripcion": "Escala visual utilizada en laboratorio."
+  },
+  {
+    "id": 6,
+    "clave": "sabor",
+    "nombre": "Sabor",
+    "icono": "😋",
+    "promedio": "Nivel 2",
+    "detalle": "Intensidad media",
+    "descripcion": "Evaluación sensorial."
+  },
+  {
+    "id": 7,
+    "clave": "consistencia",
+    "nombre": "Consistencia",
+    "icono": "🥄",
+    "promedio": "Nivel 2",
+    "detalle": "Consistencia media",
+    "descripcion": "Observación física de la infusión."
+  }
+]

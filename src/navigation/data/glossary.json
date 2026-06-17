@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "termino": "Infusión",
+    "definicion": "Preparación obtenida al colocar una planta en agua caliente para extraer sus propiedades."
+  },
+  {
+    "id": 2,
+    "termino": "pH",
+    "definicion": "Escala que mide la acidez o alcalinidad de una sustancia."
+  },
+  {
+    "id": 3,
+    "termino": "Manzanilla",
+    "definicion": "Planta medicinal utilizada tradicionalmente para aliviar molestias digestivas y promover la relajación."
+  },
+  {
+    "id": 4,
+    "termino": "Herbolaria",
+    "definicion": "Conjunto de conocimientos relacionados con el uso medicinal de las plantas."
+  },
+  {
+    "id": 5,
+    "termino": "Mazahua",
+    "definicion": "Pueblo originario del Estado de México que conserva una rica tradición cultural y conocimientos ancestrales."
+  },
+  {
+    "id": 6,
+    "termino": "Medicina Tradicional",
+    "definicion": "Prácticas de salud transmitidas de generación en generación mediante conocimientos comunitarios."
+  },
+  {
+    "id": 7,
+    "termino": "Taninos",
+    "definicion": "Compuestos vegetales asociados con propiedades antioxidantes y sabor astringente."
+  },
+  {
+    "id": 8,
+    "termino": "Patrimonio Cultural",
+    "definicion": "Conjunto de saberes, prácticas y tradiciones que identifican a una comunidad."
+  }
+]
